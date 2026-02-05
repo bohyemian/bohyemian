@@ -16,3 +16,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+| 기간 | 방문자 수 |
+|----|----|
+| Today | <!-- TODAY_VISITORS -->0<!-- TODAY_VISITORS --> |
+| Yesterday | <!-- YESTERDAY_VISITORS -->0<!-- YESTERDAY_VISITORS --> |
+| Last 7 days | <!-- WEEK_VISITORS -->0<!-- WEEK_VISITORS --> |
